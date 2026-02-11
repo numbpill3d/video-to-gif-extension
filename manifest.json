@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "GifGetter_2133",
+  "version": "1.0",
+  "description": "Allows users to right-click on videos and download them as GIFs. Created by Splicer Scorn of Hidden Layer Media. More at https://nolove.neocities.org",
+  "author": "Splicer Scorn",
+  "homepage_url": "https://voidrane.nekoweb.org",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "downloads",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["gif.js", "content.js"]
+    }
+  ],
+  "options_page": "options.html",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
